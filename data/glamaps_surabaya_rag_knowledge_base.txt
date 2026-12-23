@@ -1,0 +1,722 @@
+================================================================================
+KNOWLEDGE BASE: DIREKTORI BUDAYA & PENGETAHUAN SURABAYA (GLAMAPS)
+================================================================================
+
+1. TENTANG PLATFORM GLAMAPS
+--------------------------------------------------------------------------------
+Nama Platform : GLAMAPS (Direktori Budaya & Pengetahuan Surabaya)
+Website Utama : https://glamaps.page.gd/
+Tentang Kami  : https://glamaps.page.gd/index.php/about/
+Halaman Usulan: https://glamaps.page.gd/index.php/usulan-glam/
+Peta Interaktif: Google My Maps (Persebaran institusi GLAM di seluruh penjuru Surabaya)
+Deskripsi     : GLAMAPS menghubungkan galeri, perpustakaan, arsip, dan museum (GLAM) di seluruh Kota Surabaya dalam satu platform terpadu untuk eksplorasi sejarah, seni rupa, kearsipan, dan literasi.
+
+Visi GLAMAPS:
+Menjadi platform informasi GLAM yang memudahkan masyarakat dalam menemukan, mengenal, dan mengakses informasi mengenai berbagai institusi serta koleksi Galeri, Perpustakaan, Arsip, dan Museum (GLAM).
+
+Misi GLAMAPS:
+1. Menyediakan informasi mengenai galeri, perpustakaan, arsip, dan museum dalam satu platform terpadu.
+2. Memudahkan masyarakat dalam menemukan lokasi dan mengakses informasi institusi GLAM.
+3. Memperkenalkan keberagaman koleksi dan layanan yang tersedia di berbagai institusi GLAM.
+4. Mendorong pemanfaatan institusi GLAM sebagai sumber pengetahuan, informasi, dan edukasi bagi masyarakat.
+
+Tim Pengembang GLAMAPS:
+GLAMAPS dikembangkan oleh tiga orang mahasiswa Program Studi S1 Ilmu Informasi dan Perpustakaan, Universitas Airlangga yang memiliki ketertarikan dalam bidang informasi, perpustakaan, arsip, dan museum:
+1. Fadhilah Isnani Aryartini (Ilmu Informasi & Perpustakaan - NIM: 177241062)
+2. Alya Karunia (Ilmu Informasi & Perpustakaan - NIM: 177241023)
+3. Indah Nur Maulidya (Ilmu Informasi & Perpustakaan - NIM: 177241022)
+
+Halaman Usulan GLAM:
+- URL Formulir    : https://glamaps.page.gd/index.php/usulan-glam/
+- Tujuan          : Wadah bagi pengunjung untuk menyampaikan usulan, ide, dan masukan terkait pengembangan kualitas informasi, koleksi, fitur, dan layanan pada platform GLAMAPS.
+- Kategori Usulan : (1) Pengembangan Fitur, (2) Koleksi dan Konten, (3) Tampilan Website, (4) Aksesibilitas, (5) Informasi dan Layanan.
+- Estimasi Waktu  : Pengisian formulir memakan waktu sekitar 3–5 menit.
+
+2. KATEGORI UTAMA & SUB-KATEGORI
+--------------------------------------------------------------------------------
+- Laman Utama Perpustakaan            : https://glamaps.page.gd/index.php/perpustakaan/
+  * Sub-kategori Perpustakaan Umum    : https://glamaps.page.gd/index.php/perpustakaan-umum/
+  * Sub-kategori Perpustakaan Khusus  : https://glamaps.page.gd/index.php/perpustakaan-khusus/
+  * Sub-kategori Perpustakaan PT      : https://glamaps.page.gd/index.php/perpustakaan-perguruan-tinggi/
+- Laman Utama Museum                  : https://glamaps.page.gd/index.php/museum/
+- Laman Utama Galeri                  : https://glamaps.page.gd/index.php/galeri/
+- Laman Utama Arsip                   : https://glamaps.page.gd/index.php/arsip/
+
+================================================================================
+3. PROFIL LENGKAP MUSEUM DI KOTA SURABAYA (4 MUSEUM)
+================================================================================
+
+Gambaran Umum Museum di Surabaya:
+Surabaya memiliki 4 destinasi sejarah utama yang terdokumentasi di GLAMAPS, mencakup museum perjuangan & kepahlawanan, rumah bersejarah tokoh nasional, arsip & memori sejarah kota, serta wisata cagar budaya (Gedung Siola, Rumah Soepratman, dan Rumah Tjokroaminoto).
+
+--------------------------------------------------------------------------------
+[MUSEUM 1] MUSEUM SEPULUH NOPEMBER
+--------------------------------------------------------------------------------
+Nama Resmi         : Museum Sepuluh Nopember
+Nama Lain          : Museum 10 Nopember
+Kategori           : Museum Sejarah / Museum Khusus (Klasifikasi Tipe B)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/museum-sepuluh-nopember/
+Tahun Berdiri      : 10 November 1991
+Tanggal Diresmikan : 19 Februari 2000 (diresmikan oleh Presiden Abdurrahman Wahid)
+Pemilik & Pengelola: Pemerintah Kota Surabaya / Disbudporapar Kota Surabaya melalui UPTD terkait
+Deskripsi & Sejarah: Museum sejarah yang mendokumentasikan perjuangan arek-arek Surabaya dalam Pertempuran 10 November 1945 di kompleks Monumen Tugu Pahlawan. Berfungsi untuk pelestarian koleksi sejarah, edukasi, penelitian, dan wisata sejarah.
+Tema & Jumlah Koleksi: Perjuangan kemerdekaan & Pertempuran Surabaya (416 koleksi berdasarkan data Surabaya Tourism).
+Jenis Koleksi      : Foto Dokumentasi Pertempuran, Senjata Peninggalan, Artefak Perjuangan, Replika Surat & Seragam, Radio & Buku Harian Bung Tomo, Diorama Elektronik & Statis, serta Rekaman Pidato Bung Tomo.
+Koleksi Unggulan   :
+1. Rekaman Pidato Bung Tomo (arsip suara bersejarah yang membakar semangat perjuangan 10 November 1945).
+2. Peninggalan Bung Tomo & Senjata (radio, buku harian, serta benda peninggalan perjuangan arek-arek Surabaya).
+Pameran & Edukasi  : Pameran permanen dokumentasi & peninggalan Pertempuran Surabaya; program wisata sejarah & pembelajaran perjuangan.
+Fasilitas          : Ruang pamer, diorama elektronik & statis.
+Alamat & Kawasan   : Kompleks Monumen Tugu Pahlawan, Jl. Pahlawan, Alun-alun Contong, Kec. Bubutan, Surabaya.
+Jam & Hari Buka    : 08.00–15.00 WIB (Selasa–Minggu).
+Harga Tiket Masuk  : Umum Rp8.000 · Pelajar Rp3.000 (pelajar Surabaya gratis sesuai ketentuan).
+Reservasi          : Tiket Wisata Surabaya (https://tiketwisata.surabaya.go.id/destination/msntp-museum-sepuluh-nopember)
+Akses & Parkir     : Tersedia parkir di kompleks Tugu Pahlawan; dapat diakses kendaraan pribadi & angkutan umum. Akses kursi roda perlu konfirmasi ke pengelola.
+Ketentuan Kunjungan: Dilarang makan/minum, jaga kebersihan, ikuti arahan petugas; ketentuan fotografi mengikuti arahan petugas museum.
+Kontak & Tautan    : Telepon UPTD 0819-3700-1040 | Email: sekretariatdisbudparsby@gmail.com | Surabaya Tourism (https://tourism.surabaya.go.id/)
+Video Terkait      : https://www.youtube.com/watch?v=v_aqcodhOIk (Kenang Jasa Para Pahlawan, Intip Kisah Perjuangan di Balik Museum 10 Nopember Surabaya)
+
+--------------------------------------------------------------------------------
+[MUSEUM 2] MUSEUM H.O.S. TJOKROAMINOTO
+--------------------------------------------------------------------------------
+Nama Resmi         : Museum H.O.S. Tjokroaminoto
+Kategori           : Museum Sejarah & Biografi Tokoh / Pergerakan Nasional
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/museum-h-o-s-tjokroaminoto/
+Tahun Didirikan    : 1974
+Tahun Diresmikan   : 2017 (sebagai museum)
+Pengelola          : Disbudporapar Pemerintah Kota Surabaya
+Deskripsi & Sejarah: Museum rumah bersejarah yang merekam kehidupan dan perjuangan H.O.S. Tjokroaminoto beserta keluarga, yang juga menjadi tempat indekos sejumlah tokoh pergerakan nasional Indonesia, salah satunya Soekarno.
+Tema Koleksi       : Kehidupan H.O.S. Tjokroaminoto & pergerakan nasional.
+Jenis Koleksi      : Dokumentasi H.O.S. Tjokroaminoto, Foto Keluarga & Tokoh, Perabot / Replika Rumah, Arsip Sarekat Islam, dan Ruang Rumah Historis.
+Koleksi Unggulan   :
+1. Benda Peninggalan & Arsip (dokumentasi kehidupan H.O.S. Tjokroaminoto dan konteks pergerakan nasional).
+2. Ruang Rumah Bersejarah (tata ruang yang menjadi saksi aktivitas kaderisasi tokoh nasional).
+Program Edukasi    : Wisata edukasi sejarah pergerakan.
+Alamat & Kawasan   : Jl. Peneleh Gang VII No. 29–31, Peneleh, Kec. Genteng, Surabaya.
+Jam Operasional    : 08.00–15.00 WIB (hari buka perlu konfirmasi).
+Harga Tiket Masuk  : Umum Rp5.000 · Pelajar atau Mahasiswa Rp3.000 · Turis Rp15.000.
+Reservasi          : Tiket Wisata Surabaya (https://tiketwisata.surabaya.go.id/destination/mhost-museum-hos-tjokroaminoto)
+Akses & Parkir     : Akses kendaraan pribadi & angkutan daring; parkir di area permukiman/gang; aksesibilitas jalan & fasilitas perlu konfirmasi.
+Ketentuan Fotografi: Mengikuti kebijakan pengelola.
+Kontak & Tautan    : Telepon UPTD 0819-3700-1040 | Email: sekretariatdisbudparsby@gmail.com | Surabaya Tourism (https://tourism.surabaya.go.id/)
+Video Terkait      : https://www.youtube.com/watch?v=oCkuzVkVzwc (Melihat Sejarah Guru Bangsa di Museum HOS Tjokroaminoto)
+
+--------------------------------------------------------------------------------
+[MUSEUM 3] MUSEUM W.R. SOEPRATMAN
+--------------------------------------------------------------------------------
+Nama Resmi         : Museum W.R. Soepratman
+Nama Lain          : Museum Rumah Wafat W.R. Soepratman
+Kategori           : Museum Sejarah & Biografi Tokoh (Museum Khusus)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/museum-w-r-soepratman/
+Tanggal Diresmikan : 10 November 2018 (resmi difungsikan sebagai museum)
+Pemilik & Pengelola: Pemerintah Kota Surabaya / Disbudporapar Kota Surabaya / UPTD terkait
+Deskripsi & Sejarah: Museum rumah bersejarah milik kakak pertama beliau, Roekiyem Soepratijah, tempat Wage Rudolf Soepratman (pencipta lagu kebangsaan Indonesia Raya) tinggal sejak tahun 1937 hingga wafat pada 17 Agustus 1938.
+Tema Koleksi       : Kehidupan & perjalanan W.R. Soepratman.
+Jenis Koleksi      : Foto Keluarga & Sahabat, Replika Biola, Dokumentasi Hidup, Benda Pribadi, dan Ruang Rumah Bersejarah.
+Koleksi Unggulan   :
+1. Replika Biola W.R. Soepratman (ikon koleksi yang merepresentasikan jejak musikal sang komponis).
+2. Rumah & Dokumentasi Pribadi (ruangan dan arsip foto yang merekam perjalanan hidup beliau).
+Pameran & Edukasi  : Pameran permanen dokumentasi kehidupan W.R. Soepratman; program edukasi sejarah tokoh nasional & lagu kebangsaan Indonesia Raya.
+Fasilitas          : Ruang pamer rumah bersejarah.
+Alamat & Koordinat : Jl. Mangga No. 21, Kelurahan/Kecamatan Tambaksari, Surabaya (Koordinat: 7°15'02.2" LS, 112°45'13.6" BT).
+Jam Operasional    : 08.00–15.00 WIB (hari buka perlu konfirmasi).
+Harga Tiket Masuk  : Umum Rp5.000 · Pelajar Rp3.000.
+Reservasi          : Tiket Wisata Surabaya (https://tiketwisata.surabaya.go.id/destination/mwrso-museum-wr-soepratman)
+Kontak & Tautan    : Telepon (031) 5013518 · UPTD 0819-3700-1040 · Email: sekretariatdisbudparsby@gmail.com
+Video Terkait      : https://www.youtube.com/watch?v=s1inoawWNaY (Wisata Sejarah Surabaya - Museum W.R. Supratman)
+
+--------------------------------------------------------------------------------
+[MUSEUM 4] MUSEUM SURABAYA (GEDUNG SIOLA)
+--------------------------------------------------------------------------------
+Nama Resmi         : Museum Surabaya
+Nama Lain          : Museum Surabaya Gedung Siola
+Kategori           : Museum Sejarah & Sosial Budaya Kota
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/museum-surabaya-siola/
+Tanggal Diresmikan : 3 Mei 2015 (diresmikan oleh Wali Kota Surabaya)
+Pemilik & Pengelola: Pemerintah Kota Surabaya / Disbudporapar melalui UPTD Museum dan Gedung Seni Budaya
+Deskripsi & Sejarah: Museum yang mendokumentasikan perjalanan sejarah, pemerintahan, kehidupan sosial, budaya, dan perkembangan Kota Surabaya di bangunan cagar budaya eks-Siola (eks-Gedung Whiteaway Laidlaw).
+Tema Koleksi       : Sejarah & perkembangan Kota Surabaya.
+Jenis Koleksi      : Dokumentasi Sejarah Kota, Foto Perkembangan Kota, Peralatan Pemerintahan, Transportasi & Layanan Publik, dan Artefak Sosial Budaya.
+Koleksi Unggulan   :
+1. Artefak & Sejarah Kota (benda bersejarah serta dokumentasi layanan publik dan pemerintahan Surabaya).
+2. Jejak Transportasi (arsip visual dan koleksi yang menggambarkan dinamika mobilitas warga).
+Program Edukasi    : Wisata edukasi sejarah & budaya kota.
+Alamat & Kawasan   : Gedung Siola Lt. 1, Jl. Tunjungan No. 1–3, Kec. Genteng, Surabaya.
+Jam Operasional    : 08.00–15.00 WIB (hari buka perlu konfirmasi).
+Harga Tiket Masuk  : Umum Rp7.000 · Pelajar Rp3.500 (tarif retribusi 2026).
+Reservasi          : Tiket Wisata Surabaya (https://tiketwisata.surabaya.go.id/destination/msura-museum-surabaya)
+Akses & Parkir     : Akses kendaraan pribadi, angkutan umum & daring; parkir di fasilitas sekitar Gedung Siola.
+Kontak & Tautan    : Telepon UPTD 0819-3700-1040 · Email: sekretariatdisbudparsby@gmail.com
+Video Terkait      : https://www.youtube.com/watch?v=9v3PaDV4Fdo (EKSPLORE SEJARAH & KOLEKSI DI MUSEUM GEDUNG SIOLA - SURABAYA)
+
+================================================================================
+4. PROFIL LENGKAP LEMBAGA & DEPOT KEARSIPAN DI SURABAYA (3 INSTANSI)
+================================================================================
+
+--------------------------------------------------------------------------------
+[ARSIP 1] DINAS PERPUSTAKAAN DAN KEARSIPAN PROVINSI JAWA TIMUR (DISPERPUSIP JATIM)
+--------------------------------------------------------------------------------
+Nama Resmi         : Dinas Perpustakaan dan Kearsipan Provinsi Jawa Timur
+Singkatan          : Disperpusip Jatim
+Kategori           : Arsip – Lembaga Kearsipan Daerah (LKD) Provinsi Jawa Timur
+Instansi Induk     : Pemerintah Provinsi Jawa Timur
+Website Resmi      : https://disperpusip.jatimprov.go.id/
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/dinas-perpustakaan-dan-kearsipan-provinsi-jawa-timur-disperpusip-jatim/
+Deskripsi & Peran  : Lembaga Kearsipan Daerah (LKD) tingkat Provinsi Jawa Timur yang bertugas membantu Gubernur dalam penyelenggaraan urusan pemerintahan di bidang perpustakaan dan kearsipan, mencakup perumusan kebijakan, penyelamatan, pengolahan, pemeliharaan, pelestarian, pembinaan, pengawasan, serta pemberian akses arsip kepada publik sebagai memori kolektif dan pertanggungjawaban pemerintahan.
+
+Sejarah & Perkembangan Kelembagaan:
+- 1992 (Kantor Arsip Daerah / KAD): Pembentukan KAD Tingkat I Jawa Timur ditetapkan melalui Perda Tingkat I Jatim No. 10 Tahun 1992 (28 Desember 1992) dan beroperasi penuh pada 1995.
+- 2000 (Badan Arsip Provinsi Jawa Timur): Melalui Perda Provinsi Jatim No. 41 Tahun 2000, kelembagaan arsip ditata dengan menggabungkan Kanwil Arsip Nasional dan KAD Provinsi Jawa Timur.
+- 2008 (Badan Perpustakaan & Kearsipan): Urusan perpustakaan dan kearsipan resmi digabung menjadi satu lembaga berdasarkan Perda Provinsi Jatim No. 10 Tahun 2008.
+- 2016 (Dinas Perpustakaan & Kearsipan): Perubahan nomenklatur dari badan menjadi dinas berdasarkan Perda Jatim No. 11 Tahun 2016 dan Pergub Jatim No. 64 Tahun 2016.
+- 2023 (Penataan Organisasi Terbaru): Pergub Jatim No. 72 Tahun 2023 menjadi dasar kedudukan, susunan organisasi, tugas, fungsi, dan tata kerja dinas saat ini.
+
+3 Lokasi Operasional:
+1. Kantor Jagir (Layanan Kearsipan): Jl. Jagir Wonokromo No. 350, Surabaya.
+2. Kantor Menur (Perpustakaan & Sekretariat): Jl. Menur Pumpungan No. 32, Surabaya.
+3. Depo Arsip Utama (Pandaan): Jl. Bypass Pandaan, Kabupaten Pasuruan.
+
+Khazanah & Layanan Kearsipan:
+- Jenis Arsip yang Dikelola: Arsip Dinamis, Arsip Inaktif, Arsip Statis, Arsip Tekstual, Arsip Media Baru, dan Arsip Aset Desa.
+- Layanan & Kegiatan: Layanan informasi & penelusuran arsip; layanan baca/akses arsip sesuai ketentuan; akuisisi & pengolahan arsip statis (daftar, inventaris, guide); preservasi & restorasi arsip statis serta arsip aset desa; fumigasi depo & alih media (digitalisasi); pembinaan & pengawasan kearsipan perangkat daerah.
+- Contoh Publikasi Inventaris: "Seri Inventaris Arsip Statis: Biro Hukum Sekretariat Daerah Provinsi Jawa Timur, Periode 1965–1993, Buku I" (Diterbitkan Disperpusip Jatim, 2025).
+
+Program Unggulan Kearsipan:
+1. WARAS (Wisata Arsip Anak Sekolah) [Mulai 2015 • Pergub Jatim No. 6/2018]: Program edukasi kearsipan gratis bagi pelajar melalui pameran arsip, pemutaran film, kunjungan ruang pengelolaan arsip, tanya jawab, dan kunjungan lokasi bersejarah.
+2. REST AREA (Restorasi Arsip Aset Desa): Inovasi layanan restorasi dan penyelamatan arsip yang berkaitan dengan aset desa serta dokumen penting masyarakat pedesaan.
+3. SIKN & JIKN (Sistem Informasi Kearsipan): Portal jaringan informasi kearsipan untuk penelusuran deskripsi/informasi khazanah arsip sebelum mengajukan permohonan layanan akses.
+
+Informasi Kunjungan & Kontak:
+- Pengguna Layanan   : Perangkat daerah, peneliti, akademisi, mahasiswa, pelajar, dan masyarakat umum.
+- Jam Layanan        : Senin–Kamis: 07.30–14.30 WIB | Jumat: 09.00–14.00 WIB.
+- Ketentuan Kunjungan: Disarankan menghubungi kantor layanan kearsipan sebelum berkunjung dengan menyebutkan tema dan tujuan penelusuran.
+- Telepon            : (031) 849 99415 (Jagir) | (031) 594 7830 (Menur)
+- Email & Medsos     : disperpusip@jatimprov.go.id | Instagram: @disperpusip.jatim | Portal: SIKN Jawa Timur & JIKN Nasional.
+- Video Terkait      : https://www.youtube.com/watch?v=gZDM38yzgIc
+
+--------------------------------------------------------------------------------
+[ARSIP 2] DINAS PERPUSTAKAAN DAN KEARSIPAN KOTA SURABAYA (DISPUSIP KOTA SURABAYA)
+--------------------------------------------------------------------------------
+Nama Resmi         : Dinas Perpustakaan dan Kearsipan Kota Surabaya
+Singkatan          : Dispusip Kota Surabaya
+Kategori           : Arsip – Lembaga Kearsipan Daerah (LKD) Tingkat Kota
+Instansi Induk     : Pemerintah Kota Surabaya
+Website Resmi      : https://dispusip.surabaya.go.id/
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/dinas-perpustakaan-dan-kearsipan-kota-surabaya/
+Deskripsi & Peran  : Perangkat daerah Pemerintah Kota Surabaya yang menggabungkan urusan pemerintahan di bidang perpustakaan dan kearsipan (sebelumnya bernama Badan Arsip dan Perpustakaan Kota Surabaya). Bertanggung jawab atas pembinaan, pengelolaan arsip inaktif dan statis, akuisisi, perlindungan, serta penyediaan layanan baca arsip sebagai sumber informasi dan memori sejarah Kota Surabaya.
+
+Regulasi & Sejarah Kelembagaan:
+- 2013 (Perda No. 3/2013): Landasan hukum penyelenggaraan kearsipan di Kota Surabaya.
+- 2016 (Perwali No. 66/2016): Mengatur kedudukan, susunan organisasi, tugas, fungsi, dan tata kerja Dispusip Kota Surabaya.
+- 2021 (Perda No. 3/2021 & Perwali No. 86/2021): Ditetapkan pada 21 September 2021 sebagai dasar organisasi dan pembagian tugas bidang kearsipan saat ini.
+- 2022 (Perwali No. 93/2022): Mengatur tata kearsipan dan klasifikasi arsip di lingkungan Pemerintah Kota Surabaya.
+- 2024 (Perwali No. 65/2024): Ditetapkan pada 25 Juli 2024 sebagai dasar penyelenggaraan Sistem Informasi Kearsipan Kota (SIKK) dan Jaringan Informasi Kearsipan Kota (JIKK).
+
+Struktur Bidang Kearsipan (Perwali No. 86 Tahun 2021):
+1. Bidang Pembinaan & Layanan Kearsipan: Berfokus pada pembinaan tertib arsip di lingkungan Pemkot serta layanan dan publikasi informasi kearsipan.
+2. Bidang Pengelolaan, Perlindungan & Penyelamatan Kearsipan: Menangani penataan arsip inaktif dan statis, akuisisi, penelusuran arsip sejarah, kerja sama dengan penggiat sejarah, serta pengembangan eArsip dan integrasi SIKN/JIKN.
+
+3 Lokasi Operasional:
+1. Kantor Dinas: Jl. Tunjungan No. 1–3, Gedung Siola Lt. 4, Surabaya.
+2. Depo Dukuh Kupang (Layanan Baca Arsip Luring): Jl. Dukuh Kupang Barat I No. 1B, Surabaya.
+3. Depo Balasklumprik (Depo Arsip): Jl. Balas Klumprik, Kec. Wiyung, Surabaya.
+
+Khazanah, Layanan & Program Unggulan:
+- Jenis Arsip        : Arsip Inaktif, Arsip Statis, Arsip Sejarah Kota, dan Arsip Pemerintahan (administrasi pemerintahan kota, kelembagaan OPD, perkembangan wilayah/tata kota, serta dokumentasi sejarah & sosial Kota Surabaya).
+- Program & Sistem Informasi:
+  1. Layanan Baca Arsip (Daring via Simpul Jaringan SIKN & Luring di Depo Arsip Dukuh Kupang).
+  2. Virtual Tour Sejarah: Media edukasi digital pengenalan informasi sejarah dan ruang kota, mencakup Susur Kalimas, kearifan lokal, lokasi bersejarah, serta kawasan bersejarah di Surabaya.
+  3. SIKK, JIKK & eArsip (Perwali No. 65/2024): Sistem informasi kearsipan kota yang memfasilitasi penelusuran, akses, dan integrasi dengan JIKN/SIKN milik ANRI.
+
+Informasi Kunjungan & Kontak:
+- Pengguna Layanan   : Masyarakat Surabaya, pelajar, mahasiswa, peneliti, akademisi, penggiat sejarah, dan perangkat daerah.
+- Akses & Jam Layanan: Daring (Simpul Jaringan / SIKN) & Luring (Depo Dukuh Kupang); jam layanan perlu konfirmasi langsung ke petugas.
+- Telepon & Email    : (031) 8707329 | dispusip@surabaya.go.id | Instagram: @dispusipkotasurabaya
+- Video Terkait      : https://www.youtube.com/watch?v=WJfWozo5-ww
+
+--------------------------------------------------------------------------------
+[ARSIP 3] DEPO ARSIP BALASKLUMPRIK (BALAS KLUMPRIK)
+--------------------------------------------------------------------------------
+Nama Resmi         : Depo Arsip Balasklumprik (Balas Klumprik)
+Kategori           : Arsip – Fasilitas Penyimpanan & Pengelolaan Arsip
+Pengelola          : Dinas Perpustakaan dan Kearsipan Kota Surabaya
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/depot-arsip-balas-klumprik/
+Alamat             : Jl. Balas Klumprik, Kelurahan Balas Klumprik, Kec. Wiyung, Surabaya 60222 (dekat area persawahan).
+Deskripsi & Peran  : Salah satu dari dua depo arsip resmi milik Pemerintah Kota Surabaya (bersama Depo Dukuh Kupang) yang berfungsi sebagai pusat penyimpanan arsip pemerintah daerah, pusat dukungan pengelolaan dan pemeliharaan, sarana penyelamatan arsip, serta ruang penataan dan verifikasi arsip sesuai jadwal retensi.
+
+Riwayat Keberadaan:
+- 2018 (RKPD 2018): Tercatat sebagai lokasi kegiatan kearsipan serta pengadaan sarana penyimpanan, pengolahan, pemeliharaan, dan penyelamatan arsip Pemkot Surabaya.
+- 2021–2026 (Renstra Dispusip): Tercatat rincian sarana penyimpanan dan pengendalian lingkungan di depo ini.
+- Februari 2022: Bagian atap depo dilaporkan roboh akibat hujan deras dan angin kencang pada 21 Februari 2022 (catatan penting terkait aspek keselamatan dan mitigasi bencana bangunan).
+- 2024–2026: Terintegrasi dalam kerangka SIKK/JIKK (Perwali No. 65/2024), kajian desain interior UK Petra (2025), dan publikasi resmi Dispusip (September 2026).
+
+Fokus Pengelolaan & Aktivitas:
+- Fokus Arsip        : Arsip Pemerintah Kota, Arsip Kepegawaian, Arsip dalam Boks & Rak, serta Penyusutan & Retensi.
+- Aktivitas          : Penyimpanan, penataan & pemeliharaan arsip perangkat daerah; penyelamatan arsip & pengendalian lingkungan ruang simpan; pengelolaan arsip kepegawaian & persiapan pemusnahan sesuai jadwal retensi; distribusi & perekaman data arsip ke sistem digital (termasuk kolaborasi verifikasi bersama BKPSDM).
+
+Inventaris Sarana & Prasarana Kearsipan (Renstra 2021–2026):
+- 696 Rak Arsip (sarana penyimpanan utama boks arsip)
+- 12 Mobile / Rak Bergerak (sistem rak geser)
+- 35 Lemari Rotary (penyimpanan berputar)
+- 35 Fire Detector & 13 APAR (deteksi dini dan proteksi kebakaran)
+- 16 Blower & 4 Dehumidifier (sirkulasi udara dan pengendalian kelembapan)
+- 3 Thermohygrometer, 1 UV Meter & 1 Lux Meter (alat pantau suhu, kelembapan, dan pencahayaan)
+
+Informasi Kunjungan & Kontak Pengelola:
+- Status Akses       : Belum terverifikasi untuk umum (layanan baca luring resmi berada di Depo Dukuh Kupang). Disarankan menghubungi Dispusip Kota Surabaya terlebih dahulu untuk izin observasi atau penelitian.
+- Jam Operasional    : Senin–Kamis: 07.30–16.00 WIB | Jumat: 07.30–15.00 WIB.
+- Kantor Pengelola   : Gedung Siola Lt. 4, Jl. Tunjungan No. 1–3, Surabaya | Telepon: (031) 8707329 | Email: dispusip@surabaya.go.id.
+
+================================================================================
+5. PROFIL LENGKAP PERPUSTAKAAN DI KOTA SURABAYA (10 PERPUSTAKAAN)
+================================================================================
+
+Sub-kategori Perpustakaan di GLAMAPS:
+1. Perpustakaan Umum (https://glamaps.page.gd/index.php/perpustakaan-umum/) -> 3 Perpustakaan
+2. Perpustakaan Khusus (https://glamaps.page.gd/index.php/perpustakaan-khusus/) -> 3 Perpustakaan
+3. Perpustakaan Perguruan Tinggi (https://glamaps.page.gd/index.php/perpustakaan-perguruan-tinggi/) -> 4 Perpustakaan
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 1] PERPUSTAKAAN DISPERPUSIP JAWA TIMUR (MENUR)
+--------------------------------------------------------------------------------
+Nama Resmi         : Dinas Perpustakaan dan Kearsipan Provinsi Jawa Timur
+Nama Populer       : Perpustakaan Menur / Perpusda Jatim
+Kategori           : Library – Perpustakaan Umum Provinsi
+Pengelola          : Pemerintah Provinsi Jawa Timur
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/dinas-perpustakaan-dan-kearsipan-provinsi-jawa-timur-disperpusip-jatim/
+Tagline            : “Semangat Melayani dan Mengabdi Untuk Kemajuan Literasi Jawa Timur”
+Deskripsi          : Fasilitas perpustakaan umum tingkat provinsi yang dikelola Disperpusip Jatim (Gedung Menur untuk layanan perpustakaan & sekretariat, sedangkan kantor Jagir Wonokromo untuk layanan kearsipan). Menyediakan akses bahan bacaan, sumber informasi, layanan referensi, serta berbagai kegiatan literasi bagi masyarakat.
+
+Sejarah & Perkembangan Kelembagaan:
+1. Jalur Kelembagaan Perpustakaan (1920–2008):
+   - 9 Februari 1920 – 1950 (Centraal Bibliotheek): Berawal dari perkumpulan Openbare Leeszaal en Bibliotheek te Soerabaia atas inisiatif Wali Kota A. Meyroos. Sejak 1929 menempati gedung sendiri di Jl. Ondomohen (kini Jl. Walikota Mustajab No. 68) dan membuka layanan perpustakaan anak pada September 1931 dengan koleksi lebih dari 77.000 judul.
+   - 1950 – 1977 (Taman Pustaka Masyarakat/C): Dikelola Jawatan Pendidikan Masyarakat Perwakilan P&K Jatim berdasarkan SK Menteri PP dan K No. 8525/A (14 Agustus 1950).
+   - 1959 – 1978 (Perpustakaan Negara Provinsi Jawa Timur): Didirikan berdasarkan SK Menteri P&K No. 13477/S (27 Desember 1958) di Jl. Gentengkali No. 33. Pada 23 Februari 1977, Taman Pustaka Masyarakat/C diintegrasikan ke dalamnya di Jl. Walikota Mustajab No. 68. Pemprov juga membentuk Badan Pembina Perpustakaan Daerah pada 7 Januari 1975.
+   - 1978 – 1991 (Perpustakaan Wilayah Propinsi Jawa Timur): Pembangunan gedung baru di Jl. Menur Pumpungan No. 32 Surabaya dalam empat tahap (1988–1991) melalui APBN dan diresmikan pertengahan 1991 oleh Gubernur Sularso.
+   - 1991 – 2008 (Perpustakaan Daerah hingga Badan Perpustakaan): Berubah menjadi Perpustakaan Daerah di bawah Perpusnas RI (1 April 1991), meningkat menjadi Perpustakaan Nasional Provinsi Jawa Timur (Keppres No. 50/1997), lalu diserahkan ke Pemprov sebagai Badan Perpustakaan Propinsi Jawa Timur sejak 2 Januari 2001 (Perda No. 44/2000).
+2. Jalur Kelembagaan Kearsipan (1992–2008):
+   - 1992–2000: Kantor Arsip Daerah (KAD) Provinsi Jatim (Perda No. 10/1992), beroperasi penuh sejak 1995 di Jl. Jagir Wonokromo No. 350.
+   - 2001–2008: Badan Arsip Provinsi Jatim (Perda No. 41/2000), membangun depo arsip Jagir Wonokromo (2001–2002) dan depo arsip inaktif di Pandaan, Pasuruan (2007).
+3. Penggabungan & Nomenklatur Dinas (2008–Sekarang):
+   - 22 Agustus 2008: Penggabungan Badan Perpustakaan dan Badan Arsip menjadi Badan Perpustakaan dan Kearsipan Provinsi Jawa Timur (Perda Jatim No. 10/2008).
+   - 1 Januari 2017 – Sekarang: Berubah menjadi Dinas Perpustakaan dan Kearsipan Provinsi Jawa Timur (Perda Jatim No. 11/2016).
+
+Jenis Koleksi      : Koleksi Buku Umum, Koleksi Referensi, Koleksi Deposit & Terbitan Daerah, Koleksi Naskah Kuno Jawa Timur, dan Koleksi Digital (iJatim).
+Koleksi Unggulan   :
+1. Naskah Kuno Jawa Timur (terdokumentasi dalam Katalog Naskah Kuno Jawa Timur 2024).
+2. Koleksi Deposit Jawa Timur (karya cetak dan karya rekam terbitan daerah).
+3. Koleksi Referensi (sumber rujukan ilmiah, ensiklopedia, dan literatur penunjang penelitian).
+4. Koleksi Digital iJatim (bacaan elektronik daring melalui aplikasi iJatim).
+Layanan & Fasilitas: Layanan baca umum, layanan referensi, layanan anak, layanan deposit, Galeri Majapahit dan Wali Limo, layanan perpustakaan digital iJatim, serta kegiatan literasi dan edukasi.
+Alamat & Kawasan   : Jl. Menur Pumpungan No. 32, Kec. Sukolilo, Surabaya, Jawa Timur 60118.
+Jam Operasional    :
+- Senin – Kamis: 08.00 – 15.30 WIB (semua ruang layanan); khusus Ruang Baca Umum/Dewasa hingga 19.30 WIB.
+- Jumat: 08.30 – 16.00 WIB (semua ruang layanan); khusus Ruang Baca Umum/Dewasa hingga 20.00 WIB (di bio resmi Instagram tercantum 08.30 – 19.30 WIB).
+- Sabtu: 08.00 – 15.30 WIB.
+- Minggu & hari libur nasional: Tutup.
+Biaya Layanan      : Gratis (Rp0) untuk seluruh layanan kunjungan.
+Kontak & Digital   : Telepon: (031) 5947830 | Email: disperpusip@jatimprov.go.id | Instagram: @disperpusipprovjatim | Website: https://disperpusip.jatimprov.go.id | Digital iJatim: https://ijatim.moco.co.id
+Video Terkait      : https://www.youtube.com/watch?v=gBZ-s3rImD0
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 2] PERPUSTAKAAN UMUM KOTA SURABAYA – BALAI PEMUDA
+--------------------------------------------------------------------------------
+Nama Resmi         : Perpustakaan Umum Kota Surabaya – Unit Balai Pemuda
+Nama Populer       : Perpustakaan Balai Pemuda / Perpus Balpem
+Kategori           : Library – Perpustakaan Umum Kota
+Pengelola          : Dinas Perpustakaan dan Kearsipan Kota Surabaya
+Tahun Berdiri      : 2013
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/perpustakaan-umum-kota-surabaya-balai-pemuda/
+Motto              : “Ikhlas Melayani Anda untuk Menjadi Lebih Cerdas”
+Deskripsi & Sejarah: Berdiri pada tahun 2013 di kompleks Gedung Balai Pemuda dan menjadi salah satu perpustakaan umum terbesar di Kota Surabaya, berada di kawasan pusat kota dengan aktivitas seni, budaya, dan komunitas.
+Visi & Misi        :
+- Visi: Menjadikan sumber informasi dan mencerdaskan masyarakat Kota Surabaya.
+- Misi: (1) Membina dan mengembangkan koleksi perpustakaan; (2) Membina dan mengembangkan kualitas pelayanan perpustakaan; (3) Melestarikan koleksi sebagai hasil koleksi bangsa; (4) Membina dan mengembangkan jenis perpustakaan di lingkungan Pemkot Surabaya; (5) Menyelenggarakan penyebaran informasi kearsipan dan perpustakaan.
+Koleksi            : Lebih dari 27.000 buku dari beragam genre untuk semua kelompok usia (anak-anak, pelajar, hingga masyarakat umum).
+Koleksi Unggulan & Program:
+1. Koleksi Buku Pilihan (27.000+ buku beragam genre).
+2. Area Membaca & Belajar (ruang baca nyaman untuk belajar mandiri maupun kelompok).
+3. Aktivitas Wisata Buku (kunjungan edukatif pengenalan literasi bagi siswa tingkat TK/PAUD, SD, dan SMP).
+4. Kelas Literasi & Pembelajaran (bimbingan belajar gratis serta program pendampingan belajar khusus bagi anak disleksia).
+Layanan & Fasilitas: Membaca buku di tempat, pendaftaran kartu anggota, peminjaman buku, kelas literasi, wisata buku (TK/PAUD, SD, SMP), bimbingan belajar gratis, dan program pembelajaran khusus disleksia.
+Alamat & Kawasan   : Kompleks Gedung Balai Pemuda, Jl. Gubernur Suryo No. 15, Kec. Genteng, Pusat Kota Surabaya.
+Jam Operasional    : Senin–Jumat & Minggu: 08.00–19.00 WIB | Sabtu: 08.00–19.30 WIB | Hari Besar Libur Nasional: Tutup.
+Biaya & Syarat     : Gratis. Syarat peminjaman buku: Warga Kota Surabaya; membawa KTP (untuk usia di bawah 17 tahun membawa KK dan KIA Surabaya).
+Kontak & Digital   : Telepon: 031-99277696 | Instagram: @perpusbalpem | Portal SIPUS: https://sipus.surabaya.go.id
+Video Terkait      : https://www.youtube.com/watch?v=oAm2b1zlsio
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 3] PERPUSTAKAAN UMUM KOTA SURABAYA – RUNGKUT
+--------------------------------------------------------------------------------
+Nama Resmi         : Perpustakaan Umum Kota Surabaya – Unit Rungkut
+Nama Populer       : Perpustakaan Rungkut
+Kategori           : Library – Perpustakaan Umum Kota
+Pengelola          : Dinas Perpustakaan dan Kearsipan Kota Surabaya
+Tahun Berdiri      : 1997 (gedung unit Rungkut; cikal bakal dinas sejak 1984 melalui SK Walikota No. 605/1984)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/perpustakaan-umum-kota-surabaya-rungkut/
+Motto              : “Ikhlas Melayani Anda Untuk Menjadi Lebih Cerdas”
+Deskripsi & Sejarah: Gedung Perpustakaan Umum Kota Surabaya Unit Rungkut didirikan pada tahun 1997 sebagai perpustakaan pertama milik Pemerintah Kota Surabaya. Menjadi ruang berkumpul masyarakat wilayah Rungkut dan sekitarnya dengan karakteristik unggulan berupa ruang baca khusus ramah anak.
+Jenis Koleksi      : Koleksi buku beragam jenis bacaan, bahan bacaan masyarakat umum, dan koleksi bacaan anak (buku cerita, dongeng, dan bahan bacaan edukatif).
+Koleksi Unggulan & Dokumentasi:
+1. Ruang Baca Anak (ruang baca khusus ramah anak untuk menumbuhkan minat literasi sejak dini).
+2. Koleksi Buku Anak (ragam buku cerita, dongeng, dan bahan bacaan edukatif).
+3. Area Membaca Umum (fasilitas membaca di tempat dan ruang belajar masyarakat kawasan Rungkut).
+4. Aktivitas Literasi Masyarakat (program edukasi, wisata buku, dan kegiatan literasi berkala).
+Layanan & Fasilitas: Membaca buku di tempat, peminjaman buku, ruang baca khusus anak, kegiatan literasi, dan program edukasi masyarakat.
+Alamat & Kawasan   : Jl. Rungkut Asri Tengah No. 5–7, Kel. Rungkut Kidul, Kec. Rungkut, Surabaya, Jawa Timur 60295.
+Jam Operasional    : Perlu konfirmasi langsung kepada pengelola.
+Biaya & Keanggotaan: Gratis (Rp0) untuk membaca di tempat, mengikuti kelas literasi rutin, maupun pembuatan kartu anggota (syarat utama ber-KTP/Domisili Surabaya).
+Kontak & Digital   : Telepon Kantor: (031) 8707329 | WhatsApp Layanan (Chat Only): 0822-4586-9756 | Instagram Pengelola: @dispusip_kotasurabaya | Website: https://dispusip.surabaya.go.id | Portal SIPUS: https://sipus.surabaya.go.id
+Video Terkait      : https://www.youtube.com/watch?v=7HS6qpyoq9U
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 4] PERPUSTAKAAN BANK INDONESIA SURABAYA
+--------------------------------------------------------------------------------
+Nama Resmi         : Perpustakaan Kantor Perwakilan Bank Indonesia Provinsi Jawa Timur
+Nama Populer       : Perpustakaan BI Surabaya / PerpusBI Jatim
+Kategori           : Library – Perpustakaan Khusus
+Pengelola          : Kantor Perwakilan Bank Indonesia Provinsi Jawa Timur
+NPP                : 3578044C1000003
+Tahun Beroperasi   : 2012 sebagai perpustakaan (Gedung cagar budaya berdiri tahun 1921)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/perpustakaan-bank-indonesia-surabaya/
+Tagline Literasi   : “LIBERTI: BI-Library Selalu di Hati”
+Deskripsi & Sejarah: Perpustakaan khusus yang menyediakan sumber informasi bidang ekonomi, moneter, perbankan, dan kebijakan keuangan. Menempati bangunan cagar budaya bergaya kolonial yang awalnya merupakan rumah dinas pejabat De Javasche Bank (Woning voor Agent van Javasche Bank), dirancang biro arsitektur Architecten en Ingenieur Bureau Job en Sprij pada tahun 1921.
+Perjalanan Fungsi Bangunan:
+- 1921: Dibangun sebagai rumah dinas pejabat De Javasche Bank.
+- 1975: Dialihfungsikan menjadi Museum Mpu Tantular.
+- 2004: Diserahkan kembali kepada Bank Indonesia.
+- 2012: Mulai difungsikan sebagai perpustakaan Kantor Perwakilan Bank Indonesia Provinsi Jawa Timur.
+Jenis Koleksi      : Ekonomi dan Moneter, Perbankan dan Sistem Keuangan, Kebijakan Ekonomi, Manajemen dan Hukum, Buku Pengetahuan Umum, serta Koleksi Sastra & Bacaan Pelengkap.
+Koleksi Unggulan   :
+1. Literatur Ekonomi dan Moneter (kebijakan moneter, stabilitas sistem keuangan, dan perekonomian Indonesia).
+2. Literatur Sejarah Perbankan (sejarah perbankan nasional dan perjalanan BI dari masa De Javasche Bank).
+3. Koleksi Publikasi Bank Indonesia (laporan perekonomian, kajian riset, buletin kebijakan, terbitan resmi BI).
+4. Bangunan Perpustakaan Bersejarah (gedung cagar budaya peninggalan 1921 karya Job en Sprij).
+Layanan & Fasilitas: Layanan baca di tempat, layanan referensi, akses informasi ekonomi dan perbankan, Wi-Fi & komputer akses jurnal, kegiatan literasi, layanan pegawai internal & masyarakat umum (terbatas).
+Alamat & Kawasan   : Jl. Taman Mayangkara No. 6, Kawasan Darmo, Kec. Wonokromo, Surabaya, Jawa Timur 60241.
+Jam Operasional    : Senin–Sabtu, 08.00–16.30 WIB (Minggu dan hari libur tutup).
+Biaya & Syarat     : Gratis bagi seluruh pengunjung (pelajar, mahasiswa, peneliti, maupun masyarakat umum) untuk membaca di tempat, menggunakan ruang baca, Wi-Fi, dan komputer akses jurnal. Syarat masuk: registrasi mandiri pada komputer buku tamu di area lobi serta menitipkan tas pribadi di loker.
+Kontak & Digital   : Telepon: (031) 5674276 | Email: perpusbisby@gmail.com | Instagram: @perpusbi | Website BI: https://www.bi.go.id | Layanan Perpus BI: https://perpustakaan-bi.org
+Video Terkait      : https://www.youtube.com/watch?v=88JhaaUaJ38
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 5] PERPUSTAKAAN MEDAYU AGUNG
+--------------------------------------------------------------------------------
+Nama Resmi         : Perpustakaan Medayu Agung
+Nama Populer       : Medayu Agung
+Kategori           : Library – Perpustakaan Khusus / Swasta
+Pengelola          : Yayasan Medayu Agung
+Tahun Berdiri      : 2001
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/perpustakaan-medayu-agung/
+Tagline            : “Perpustakaan yang menyimpan sejarah bangsa”
+Deskripsi & Sejarah: Didirikan tahun 2001 di bawah naungan Yayasan Medayu Agung dengan fokus pada pelestarian sejarah, seni, serta kebudayaan Indonesia. Memiliki sekitar 7.500 eksemplar literatur (belum termasuk koleksi koran, majalah, dan foto-foto sejarah), termasuk publikasi langka dari abad ke-19 dan awal abad ke-20 sebagai sumber primer penelitian sejarah.
+Jenis Koleksi      : Literatur Sejarah Indonesia, Buku Terbitan Abad ke-19 & Awal Abad ke-20, Koran dan Majalah Lama, Foto-Foto Dokumentasi Sejarah, Literatur Seni & Kebudayaan Indonesia, dan Bahan Dokumentasi Sejarah Bangsa.
+Koleksi Unggulan   :
+1. Koleksi Buku Sejarah Terbitan Lama (publikasi langka abad ke-19 hingga awal abad ke-20).
+2. Koran dan Majalah Bersejarah (arsip terbitan berkala dan surat kabar lama).
+3. Foto Dokumentasi Sejarah Indonesia (himpunan foto visual dinamika sejarah, sosial, dan budaya).
+4. Literatur Sejarah Sosial dan Politik (rujukan pemikiran kebangsaan, sejarah sosial, dan dinamika politik).
+Layanan & Catatan  : Akses koleksi untuk penelusuran informasi, pemanfaatan koleksi sebagai referensi sejarah, penelusuran literatur dan dokumentasi, serta kunjungan dan konsultasi pengelola. (Catatan: Layanan peminjaman keluar, reproduksi dokumen, dan layanan digital belum dapat dipastikan; disarankan menghubungi pengelola terlebih dahulu).
+Alamat & Kawasan   : Jl. Medayu Selatan Gang IV No. 42–44, Perumahan Medayu Agung Regency, Kel. Medokan Ayu, Kec. Rungkut, Surabaya.
+Jam Operasional    : Senin–Jumat: 09.00–16.00 WIB | Sabtu: 09.00–13.00 WIB | Minggu & Hari Libur Nasional: Tutup (terkadang buka pada malam hari di akhir pekan jika ada acara khusus seperti bedah buku atau diskusi sastra).
+Biaya & Reservasi  : Gratis (Rp0) untuk umum, pelajar, maupun mahasiswa yang membaca/meneliti di tempat. Pengunjung umum dapat datang langsung pada jam kerja; untuk kunjungan rombongan atau pencarian arsip/kliping langka sangat disarankan menghubungi pengelola terlebih dahulu.
+Kontak & Digital   : Telepon Kantor: (031) 8703505 | WhatsApp: 0811-324-989 | Email: perpus_ma@yahoo.com | Instagram: @sahabatmedayuagung | Website: https://medayuagung.wordpress.com
+Video Terkait      : https://www.youtube.com/watch?v=4KZgN9to9BI
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 6] MÉDIATHÈQUE IFI SURABAYA
+--------------------------------------------------------------------------------
+Nama Resmi         : Médiathèque Institut Français d'Indonésie – Surabaya
+Nama Populer       : Médiathèque IFI Surabaya / Mediatek IFI
+Kategori           : Library – Perpustakaan Khusus / Pusat Sumber Informasi Budaya
+Lembaga Induk      : Institut Français d'Indonésie (IFI)
+Tahun Berdiri      : 1967 (cikal bakal CCF/CCCL di Darmokali); 1 April 2012 (transformasi resmi menjadi IFI Surabaya di Jl. Ratna)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/mediatheque-ifi-surabaya/
+Tagline            : “Pusat informasi tentang Prancis kontemporer dan kebudayaannya”
+Deskripsi & Sejarah: Pusat sumber informasi mengenai Prancis kontemporer dan kebudayaannya yang menyediakan koleksi buku, majalah, CD, DVD, board game, serta sumber belajar bahasa dan budaya Prancis. Berawal dari Centre Culturel Français (CCF) / CCCL di Darmokali sejak 1967, lalu resmi menjadi Institut Français d'Indonésie (IFI) Surabaya pada 1 April 2012 di Kompleks AJBS, Ngagel.
+Jenis Koleksi      : Buku Berbahasa Prancis (novel, komik bande dessinée, bahan ajar), Buku Kebudayaan Prancis, Majalah, CD, DVD, Board Game, dan Koleksi Multimedia.
+Koleksi Unggulan   :
+1. Buku-Buku Berbahasa Prancis (literatur, novel, komik bande dessinée, dan bahan ajar bahasa Prancis).
+2. Literatur Kebudayaan & Masyarakat Prancis (ulasan seni, sejarah, pemikiran, dan masyarakat kontemporer).
+3. Koleksi Film, Musik & Board Game (CD, DVD, serta permainan papan interaktif).
+4. Koleksi Digital Culturethèque (e-book, majalah digital, musik, dan materi belajar daring).
+Layanan & Fasilitas: Akses koleksi membaca di tempat, peminjaman buku/majalah/CD/DVD, katalog buku daring, Culturethèque (perpustakaan digital IFI), Biblio Clic (layanan peminjaman jarak jauh), serta fasilitas board game, konsol PS4, dan iPad.
+Ketentuan Peminjaman:
+- Buku & Majalah: Durasi 15 hari (denda keterlambatan Rp5.000/periode).
+- CD & DVD: Durasi 7 hari (denda keterlambatan Rp10.000/periode).
+- Batas peminjaman fisik: Maksimal 5 koleksi (perpanjangan maks. 2 kali); untuk anggota keluarga maksimal 10 koleksi selama 1 bulan. Dokumen hilang/rusak diganti sesuai harga dokumen.
+Tarif Keanggotaan Resmi (sudah termasuk akses digital Culturethèque):
+- Anggota Umum (Individu): Rp200.000/tahun
+- Anggota Siswa IFI: Rp120.000/tahun
+- Anggota Keluarga: Rp400.000/tahun (maks. 10 koleksi selama 1 bulan)
+- Akses Digital (Culturethèque saja): Rp20.000/bulan
+Alamat & Kawasan   : Kompleks AJBS, Jl. Ratna No. 14, Blok C2, Ngagel, Surabaya 60246.
+Jam Operasional    : Senin–Jumat: 10.00–19.00 WIB | Sabtu: 10.00–17.00 WIB | Minggu & Hari Libur Nasional: Tutup.
+Biaya Baca di Tempat: Gratis dan terbuka untuk masyarakat umum (cukup mengisi buku tamu di tempat).
+Kontak & Digital   : Telepon: (031) 5035035 | WhatsApp: +62 812-1689-2121 | Email: mediatek.surabaya@ifi-id.com | Website: https://www.ifi-id.com/surabaya | Portal Digital: https://www.culturetheque.com
+Video Terkait      : https://www.youtube.com/watch?v=SlDfB7r0JsI
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 7] PERPUSTAKAAN UNIVERSITAS AIRLANGGA (UNAIR)
+--------------------------------------------------------------------------------
+Nama Resmi         : Perpustakaan Universitas Airlangga
+Nama Populer       : Perpustakaan UNAIR (PUA)
+Kategori           : Library – Perpustakaan Perguruan Tinggi
+Pengelola          : Universitas Airlangga
+Tahun Berdiri      : April 1955 (diintegrasikan dari perpustakaan fakultas menjadi sistem terpadu pada 1970)
+Jumlah Koleksi     : 100.000+ koleksi
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/perpustakaan-universitas-airlangga/
+Deskripsi & Sejarah: Pusat sumber belajar dan informasi akademik yang mendukung pendidikan, penelitian, dan pengembangan ilmu pengetahuan di lingkungan UNAIR. Bermula sejak April 1955 (Perpustakaan Kantor Pusat UNAIR dan perpustakaan fakultas seperti Kedokteran, Kedokteran Gigi, Ekonomi, Hukum, dan Farmasi), lalu digabungkan menjadi sistem terintegrasi melalui keputusan rektor tahun 1970. Layanan tersebar di Kampus A (Dharmahusada), Kampus B (Dharmawangsa), dan Kampus C (Mulyorejo).
+Jenis Koleksi      : Buku Teks & Umum, Buku Referensi, Jurnal Ilmiah, E-book, E-journal & eResources, Skripsi, Tesis & Disertasi, Laporan Penelitian, Terbitan Pemerintah & CPPS, dan Koleksi Khusus.
+Layanan Civitas Akademika: e-Library, Layanan Koleksi Khusus, Layanan Referensi, Layanan Ruang Baca Umum, Layanan Sirkulasi, Layanan Narayana, Layanan Bloomberg, movio., dan Kertas Ekspresi.
+Fasilitas & Layanan Unggulan:
+1. Satria Airlangga Corner (SAC): Kelompok koleksi unggulan/khusus pada laman resmi perpustakaan.
+2. Nation Building Corner: Koleksi tematik/khusus perpustakaan.
+3. movio.: Ruang layanan audio-video dengan empat area (Learning, Collaboration, Creativity, dan Studio).
+4. Bloomberg Terminal: Terminal akses data keuangan berbasis jadwal dan kuota sesi.
+5. Ruang Narayana: Fasilitas inklusif dengan perangkat pendukung seperti komputer bicara/NVDA dan Zoom Magnifier.
+Alamat & Lokasi    :
+- Kampus A: Jl. Prof. Dr. Moestopo No. 47, Surabaya 60131 (catatan: sempat diberitakan dalam perbaikan).
+- Kampus B (Utama): Jl. Dharmawangsa Dalam, Kec. Gubeng, Surabaya 60286.
+- Kampus C: Jl. Dr. Ir. H. Soekarno, Mulyorejo, Surabaya 60115.
+Jam Operasional (Agustus 2025): Senin–Jumat: 07.30–22.00 WIB | Sabtu: 08.00–16.00 WIB | Minggu: Tutup.
+Kontak & Digital   : Telepon (Kampus B): (031) 5030826 | WA Layanan movio/Narayana: 0822-3151-7409 | Website: https://lib.unair.ac.id/wplib/ | OPAC AILIS: https://ailisx.lib.unair.ac.id/opac/ | Repository: https://repository.unair.ac.id/
+Video Terkait      : https://www.youtube.com/watch?v=fSQFlVfR1OQ
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 8] PERPUSTAKAAN INSTITUT TEKNOLOGI SEPULUH NOPEMBER (ITS)
+--------------------------------------------------------------------------------
+Nama Resmi         : Perpustakaan Institut Teknologi Sepuluh Nopember
+Nama Populer       : Perpustakaan ITS
+Kategori           : Library – Perpustakaan Perguruan Tinggi
+Pengelola          : Institut Teknologi Sepuluh Nopember
+Tahun Berdiri      : 1959 sebagai Perpustakaan YPTT; diresmikan sebagai Perpustakaan ITS pada 1960
+Kode Registrasi    : ID-JI2002002 (Direktori FPPTI Jawa Timur)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/perpustakaan-institut-teknologi-sepuluh-nopember-its/
+Deskripsi & Sejarah: Bermula dari Perpustakaan Yayasan Perguruan Tinggi Teknik 10 November (YPTT) tahun 1959 di Jl. Embong Ploso No. 12, kemudian diresmikan sebagai Perpustakaan ITS tahun 1960 bersamaan peresmian ITS sebagai PTN. Kini menempati gedung 5 lantai di Kampus Sukolilo dan dikembangkan sebagai Learning Resource Centre.
+Jenis Koleksi      : Buku Teks Sains & Teknologi, Jurnal Ilmiah Cetak & Elektronik, Tugas Akhir Mahasiswa, Skripsi, Tesis & Disertasi, Laporan Penelitian, Koleksi Referensi, Koleksi Audiovisual, serta Standar & Dokumen Teknis.
+Layanan Perpustakaan: Layanan sirkulasi, layanan referensi, Ask a Librarian, akses e-journal dan e-book, akses sumber informasi melalui VPN, perpanjangan buku online, E-Thesis Delivery, E-Resources Delivery, literasi informasi daring, dan E-Bebas Pustaka.
+Zonasi Fasilitas Gedung 5 Lantai:
+- Lantai 1: MIGAS Corner, Creative Co-Working Space (CCWS), kafetaria, loker, dan meja informasi.
+- Lantai 2: Ruang seminar, ruang rapat, Papirus Learning Space, dan area belajar.
+- Lantai 3: dr. Angka Corner, IDIS Corner, SNI Corner, serta layanan referensi dan e-resources.
+- Lantai 4: Fasilitas multimedia, teater mini, dan IKOMA Corner.
+- Lantai 5: Layanan sirkulasi/tandon dan Inspire Space.
+Alamat & Kawasan   : Gedung Perpustakaan, Kampus Utama ITS, Jl. Raya ITS, Keputih, Kec. Sukolilo, Surabaya 60111.
+Jam Operasional    :
+- Jam Perkuliahan Normal: Senin–Kamis: 07.30–20.00 WIB | Jumat: 08.30–20.00 WIB | Sabtu: 08.00–14.00 WIB | Minggu: Tutup.
+- Masa Libur Kuliah: Senin–Kamis: 07.30–20.00 WIB | Jumat: 08.30–20.00 WIB | Sabtu–Minggu: Tutup.
+Kontak & Digital   : Telepon: (031) 5994251–54 | Website: https://www.its.ac.id/perpustakaan
+Video Terkait      : https://www.youtube.com/watch?v=q-KSHnNDl3M
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 9] UPT PERPUSTAKAAN UNIVERSITAS NEGERI SURABAYA (UNESA)
+--------------------------------------------------------------------------------
+Nama Resmi         : UPT Perpustakaan Universitas Negeri Surabaya
+Nama Populer       : Perpustakaan UNESA / UNESA Central Library
+Kategori           : Library – Perpustakaan Perguruan Tinggi
+Pengelola          : Universitas Negeri Surabaya
+Tahun Berdiri      : 1964 (bersamaan dengan IKIP Surabaya)
+NPP                : 3578222D1019480
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/upt-perpustakaan-universitas-negeri-surabaya-unesa/
+Deskripsi & Sejarah: Berdiri bersamaan dengan IKIP Surabaya pada 1964. Awalnya memiliki empat gedung (F1–F4, 1988) di Kampus Ketintang, lalu pada 1999 memperoleh gedung enam lantai melalui program Islamic Development Bank (IsDB) di kompleks Gedung Rektorat UNESA Lidah Wetan.
+Visi & Misi        :
+- Visi: Unggul dan kukuh dalam penyediaan pustaka dan layanan pemustaka untuk mendukung iklim akademik Universitas Negeri Surabaya.
+- Misi: (1) Menyediakan koleksi bahan pustaka cetak dan daring sesuai kebutuhan UNESA; (2) Mengembangkan layanan pemustaka sesuai perkembangan IPTEK; (3) Menyebarkan informasi yang dimiliki perpustakaan; (4) Memelihara aset perpustakaan; (5) Mengembangkan sistem, tenaga perpustakaan, dan kerja sama antarpustakaan.
+Subjek & Jumlah Koleksi: Pendidikan, sains, teknologi, sosial humaniora, olahraga, seni. Jumlah: 11.995 judul e-book (publikasi Nov 2026); data koleksi fisik (52.113 judul / 138.332 eksemplar) merujuk laporan periode terdahulu.
+Jenis Koleksi      : Buku Ilmiah & Buku Teks, Jurnal Ilmiah Nasional & Internasional, Surat Kabar, Majalah & Terbitan Berkala, Skripsi, Tesis & Disertasi, Laporan Penelitian, E-Book, serta Karya Ilmiah & Publikasi Sivitas Akademika.
+Fasilitas Digital & Unggulan:
+1. IOPAC UNESA: Sistem penelusuran katalog buku fisik secara daring.
+2. VMSUL (Visitor Management System): Layanan kartu perpustakaan digital terhubung SSO UNESA dan pencatatan kunjungan.
+3. Digilib UNESA: Repositori digital karya ilmiah sivitas akademika (skripsi, tesis, disertasi, laporan penelitian).
+4. Ebook 1 UNESA & RemoteXs: Akses koleksi e-book dan akses jurnal elektronik dari luar kampus via RemoteXs.
+Layanan & Fasilitas: Sirkulasi & perpanjangan buku, referensi & informasi, terbitan berkala, penelusuran katalog, peminjaman karya tulis ilmiah, laboratorium komputer, bimbingan pemustaka, bebas perpustakaan, pengiriman karya akhir, dan akses repositori/elektronik.
+Alamat & Kawasan   : Gedung YL / IsDB Library, Kampus UNESA Lidah Wetan (dekat Gedung Rektorat), Jl. Rektorat, Desa Lidah Wetan, Kec. Lakarsantri, Surabaya 60213.
+Jam Operasional    : Senin–Kamis: 08.00–20.30 WIB | Jumat: 08.00–21.00 WIB | Sabtu–Minggu: 08.00–15.00 WIB | Hari libur nasional: Tutup.
+Kontak & Digital   : Telepon: (031) 99423870 | WhatsApp Lobby: 085117215890 | WhatsApp Sirkulasi/Perpanjangan: 087898492278 | Email: perpustakaan@unesa.ac.id | Website: https://library.unesa.ac.id
+Video Terkait      : https://www.youtube.com/watch?v=c_N6eGMryo8
+
+--------------------------------------------------------------------------------
+[PERPUSTAKAAN 10] PETRA CHRISTIAN UNIVERSITY LIBRARY (PERPUSTAKAAN UK PETRA)
+--------------------------------------------------------------------------------
+Nama Resmi         : Petra Christian University Library
+Nama Populer       : Perpustakaan UK Petra / Petra Library
+Kategori           : Library – Perpustakaan Perguruan Tinggi Swasta
+Pengelola          : Universitas Kristen Petra
+Tahun Berdiri      : 1966
+NPP                : 3578022D2019385
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/petra-christian-university-library/
+Motto              : “A Caring Learning Zone”
+Deskripsi & Sejarah: Didirikan tahun 1966 dengan koleksi awal 696 buku dan 46 majalah. Berpindah ke gedung khusus akademik pada 1977, mengintegrasikan sistem otomasi SPEKTRA (1992), terhubung internet (1995), dan menyediakan layanan online sejak 1996. Mengembangkan konsep A Caring Learning Zone yang mendukung pengalaman belajar dan interaksi pengguna.
+Statistik Koleksi & Fasilitas (Data per 31 Agustus 2025):
+- Luas bangunan perpustakaan: 4.213,38 m²
+- Judul buku cetak: 86.074 judul
+- Judul koleksi digital lokal: 63.720 judul
+- Judul audiovisual: 7.335 judul
+- E-book: 3.487 judul
+- Database ilmiah: 12 basis data
+- Judul e-text berlangganan: 28 judul (akses bersamaan 640+)
+Jenis Koleksi      : Buku Cetak, Koleksi Digital, Koleksi Serial, E-Book, Koleksi Audiovisual, Koleksi Khusus, serta Jurnal & Basis Data Ilmiah.
+Koleksi Unggulan & Fasilitas:
+1. Koleksi Khusus & Digital Lokal (repositori digital lokal & koleksi khusus riset sivitas akademika UK Petra).
+2. Buku Cetak & Audiovisual (86.074 judul buku cetak multidisiplin & 7.335 judul audiovisual).
+3. Langganan E-Text & Basis Data Elektronik (12 basis data ilmiah dengan dukungan akses bersamaan 640+ pengguna).
+4. Layanan Referensi & Assistance Corner (pendampingan penelusuran literatur & fasilitas inklusif bagi pemustaka berkebutuhan khusus).
+Layanan Perpustakaan: Layanan sirkulasi, peminjaman dan pengembalian, perpanjangan koleksi, pemesanan koleksi, pendaftaran anggota, layanan referensi, kelas literasi informasi, Self Check Desk, Ask a Librarian, dan Assistance Corner.
+Alamat & Kawasan   : Kampus Universitas Kristen Petra, Jl. Siwalankerto No. 121–131, Kec. Wonocolo, Surabaya 60236.
+Jam Operasional    :
+- Jam Masa Kuliah: Senin–Jumat: 08.00–18.45 WIB | Sabtu: 09.00–14.45 WIB | Minggu: Tutup (Tutup sementara setiap Senin pukul 10.30–12.00 WIB untuk kebaktian universitas).
+- Jam Masa Libur: Senin–Jumat: 08.00–15.15 WIB | Sabtu–Minggu: Tutup.
+Kontak & Digital   : Telepon: (031) 2983212 | WhatsApp: +62 812-3446-0189 | Email: library@petra.ac.id | Website: https://library.petra.ac.id
+Video Terkait      : https://www.youtube.com/watch?v=2Te-DKEi6P4
+
+================================================================================
+6. PROFIL LENGKAP GALERI & RUANG SENI DI SURABAYA (6 GALERI)
+================================================================================
+
+--------------------------------------------------------------------------------
+[GALERI 1] GALERI PRABANGKARA
+--------------------------------------------------------------------------------
+Nama Resmi         : Galeri Prabangkara
+Nama Alternatif    : Galeri Prabangkara Taman Budaya Jawa Timur
+Kategori           : Gallery – Ruang Pamer Seni Rupa (Surabaya Pusat)
+Lembaga Induk      : UPT Taman Budaya Jawa Timur
+Tahun Berdiri      : 10 Februari 2015 (gedung galeri, diresmikan Kacung Marijan selaku Dirjen Kebudayaan 2015)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/galeri-prabangkara/
+Deskripsi & Sejarah: Ruang pamer seni rupa dua lantai di kompleks UPT Taman Budaya Jawa Timur (berdekatan dengan Gedung Kesenian Cak Durasim). Nama Prabangkara merujuk pada pelukis masa Kerajaan Majapahit (Sungging Prabangkara). Lantai 1 memamerkan koleksi tetap Taman Budaya Jatim, sedangkan lantai 2 berfungsi sebagai ruang pamer temporer untuk komunitas perupa, pameran tugas akhir mahasiswa, dan seniman profesional.
+Fokus Seni & Karya : Seni Lukis, Seni Instalasi, Seni Patung, Seni Tradisional & Topeng, serta Fotografi & Arsip Visual.
+Layanan & Fasilitas: Pameran koleksi permanen & temporer, fasilitasi pameran komunitas & kelompok perupa, fasilitasi pameran akademik mahasiswa seni rupa, penyewaan ruang pamer lantai 2, apresiasi & diskusi seni rupa, pameran berbasis riset sejarah & arsip budaya. Fasilitas: ruang pamer lantai 1 & 2, resepsionis, pencahayaan, partisi display 2D & 3D, area tunggu, toilet, parkir depan gedung, dan aksesibilitas disabilitas.
+Riwayat Pameran Terdokumentasi:
+- Let’s Imagine the Future Together – Sanggar DAUN (25–30 April 2026): 45 karya dari 22 seniman & arsip 22 tahun Sanggar DAUN.
+- Jaman Semono (3–10 Mei 2026): Kelompok perupa Yang Ada (25 karya dari 15 seniman).
+- Alaras Terang (3–10 Juni 2026): Mahasiswa S1 Pendidikan Seni Rupa Universitas PGRI Adi Buana Surabaya.
+- Simulakra #2 (Juni 2026): Pameran 12 perupa tentang realitas & representasi digital.
+- Persona Kelana (Agustus 2026): 50 lukisan dan 2 instalasi dari 9 perupa.
+- Dari Gosari ke Kasongan (17–22 September 2026): Pameran tunggal Arik S. Wartono (tradisi gerabah).
+- Arteria – KoSeRuYa (29 September–9 Oktober 2026): 48 perupa lintas generasi dalam Pekan Seni Rupa Jawa Timur 2026.
+- Pascamasa (12–19 Desember 2026): 26 perupa Malang Raya diinisiasi Lesbumi Malang.
+Alamat & Kawasan   : Jl. Genteng Kali No. 85, Kel. Genteng, Kec. Genteng, Surabaya 60275 (Kompleks UPT Taman Budaya Jawa Timur).
+Jam & Tiket        : 08.00–15.00 WIB (mengikuti jadwal masing-masing pameran). Harga tiket umumnya gratis (tergantung agenda pameran). Pengajuan ruang pamer melalui pengelola UPT.
+Kontak & Digital   : Telepon: 031-5342128 | WhatsApp: 0821-3000-5785 | Email: tamanbudayajatim@yahoo.co.id | Instagram: @cak_durasim | Website: https://cakdurasim.com/ & https://www.tiketcakdurasim.com/gedung/2
+Video Terkait      : https://www.youtube.com/watch?v=Vfwijv7ckcI
+
+--------------------------------------------------------------------------------
+[GALERI 2] V GALLERY BY TEH VILLA
+--------------------------------------------------------------------------------
+Nama Resmi         : V Gallery by Teh Villa
+Nama Sebelumnya    : Teh Villa Gallery / Teh Villa Gallery Art
+Kategori           : Gallery – Galeri Seni Rupa di Lingkungan Pabrik Teh (Surabaya Timur)
+Lembaga Induk      : PT Karya Mas Makmur (merek Teh Villa, berdiri Juli 1981)
+Tahun Berdiri      : 12 Desember 2021 (Inisiator: Ronald Sitolang)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/v-gallery-by-teh-villa/
+Deskripsi & Sejarah: Berdiri pada 12 Desember 2021 atas inisiatif Ronald Sitolang pada masa pandemi COVID-19 dengan mengubah ruang kantor pabrik teh PT Karya Mas Makmur di kawasan industri Rungkut menjadi galeri seni alternatif. Menggabungkan apresiasi seni rupa, dukungan seniman, kegiatan melukis, program sosial, serta edukasi proses produksi teh melalui area pengamatan berkaca di dalam pabrik.
+Fokus Seni & Karya : Lukisan Realisme, Ekspresionisme, Seni Abstrak, dan Seni Instalasi.
+Layanan & Fasilitas: Pameran seni rupa & Gallery Walk, Painting Session (melukis di kanvas utama), Mini Painting Kit (bisa dibawa pulang), edukasi produksi teh melalui ruang kaca, kolaborasi seni & lembaga pendidikan, serta kegiatan sosial & donasi penjualan karya. Fasilitas: ruang pamer bertingkat, area melukis, ruang kaca pengamatan produksi teh, area tangga dengan kutipan motivasi & informasi kalori, serta menu E-Catalog & Artist di situs galeri.
+Riwayat Pameran Terdokumentasi:
+- Waskita Rupa: Dharma-Tirtha-Matra (11–16 Oktober 2022): Kolaborasi bersama ISI Denpasar.
+- Diversity – Pameran ke-12 (12 Desember 2023): Peringatan ulang tahun ke-2 galeri melibatkan 13 perupa lintas daerah.
+- Catur Warsa: Realisme Bali (Desember 2025): Peringatan 4 tahun galeri menonjolkan tradisi realisme seniman Bali.
+- Rhythms of Life – Pameran ke-19 (Desember 2026): Menghadirkan 3 perupa asal Bali (I Nyoman Tulus, I Nyoman Erawan, I Ketut Sugantika Lekung).
+Alamat & Kawasan   : Jl. Raya Rungkut Industri II No. 53, Kali Rungkut, Kec. Rungkut, Surabaya 60293 (dalam kompleks pabrik Teh Villa, dekat pintu keluar Tol Rungkut).
+Jam & Tiket        : Kamis–Sabtu, 09.30–11.30 WIB & 13.00–15.00 WIB. Tiket: Rp25.000 (kanvas utama + goodie bag) / Rp50.000 (mini painting kit + goodie bag). Ketentuan: Wajib reservasi terlebih dahulu melalui laman website atau Instagram.
+Kontak & Digital   : Telepon: 0813-3182-3757 | Email: tehvillagallery@gmail.com | Instagram: @vgallerybytehvilla
+Video Terkait      : https://www.youtube.com/watch?v=RZ9AcwPSCXI
+
+--------------------------------------------------------------------------------
+[GALERI 3] ARTS.ID ART SPACE
+--------------------------------------------------------------------------------
+Nama Resmi         : ARTS.ID Art Space
+Nama Alternatif    : ARTS.ID; Ariel Ramadhan Art Space
+Kategori           : Gallery – Ruang Seni Rupa Kontemporer (Surabaya Selatan)
+Tokoh Terkait      : Ariel Ramadhan
+Tahun Beroperasi   : Desember 2023
+Status Koleksi     : Pameran temporer / bergilir (belum ada inventaris koleksi permanen)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/arts-id-art-space/
+Deskripsi & Sejarah: Ruang seni independen di kawasan Ngagel yang berkaitan erat dengan aktivitas artistik pelukis Ariel Ramadhan, sekaligus membuka ruang pamer bersama lintas generasi dan lintas medium. Diperkenalkan publik pada Desember 2023 bersamaan dengan pameran tunggal kelima Ariel Ramadhan bertajuk "Metamorfosis" (24 karya, bagian dari Biennale Jatim X).
+Jenis Karya        : Seni Lukis, Seni Grafis & Cetak, Drawing, Fotografi Pinhole, dan Instalasi.
+Layanan & Program  : Penyelenggaraan pameran tunggal & kelompok, ruang apresiasi seni terbuka bagi publik, kegiatan & diskusi komunitas fotografi, serta workshop pembuatan kamera lubang jarum (pinhole). Fasilitas: ruang pamer tunggal/kelompok, ruang komunitas, dan area parkir relatif luas.
+Riwayat Pameran Terdokumentasi:
+- Metamorfosis – Ariel Ramadhan (13 Desember 2023–13 Januari 2024): Pameran tunggal 24 karya (Biennale Jatim X & peluncuran ARTS.ID).
+- Worldwide Pinhole Photography Day 2024 (April–27 Juni 2024): Pameran fotografi kamera lubang jarum komunitas fotografi.
+- Tiga Masa – Ariel Ramadhan, Arik S. Wartono, dan Saiful Hadjar (24 Agustus–25 Oktober 2025): Pameran bersama 3 perupa lintas generasi (16 karya lukisan, fotografi, dan grafis), gratis untuk umum.
+Alamat & Kawasan   : Jl. Lombok No. 10, Ngagel, Kec. Wonokromo, Surabaya 60246.
+Jam & Tiket        : Setiap hari, 10.00–18.00 WIB. Harga tiket bervariasi per pameran (mengikuti jadwal & ketentuan masing-masing pameran).
+Kontak & Digital   : WhatsApp: +62 815 8792 959 | Instagram: @arts.id1999
+Video Terkait      : Belum tersedia video tersemat pada profil.
+
+--------------------------------------------------------------------------------
+[GALERI 4] ARTLAB LOUNGE
+--------------------------------------------------------------------------------
+Nama Resmi         : ArtLab Lounge
+Nama Alternatif    : ArtLab, Art Lab Lounge, Artlab Lounge
+Kategori           : Gallery – Ruang Seni & Komunitas (Surabaya Pusat)
+Perwakilan         : Saiful Mujib Maruf
+Status Koleksi     : Pameran temporer / bergilir (belum ada inventaris koleksi permanen)
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/artlab-lounge/
+Deskripsi & Sejarah: Ruang seni dan tempat penyelenggaraan pameran individu maupun kelompok yang menjadi wadah pertemuan komunitas seni rupa di Surabaya. Aktivitas pamerannya tercatat sejak tahun 2023 melalui berbagai pameran lintas medium (lukis, cat air, fotografi, hingga seni bonsai).
+Jenis Karya        : Seni Lukis, Seni Gambar (Drawing), Observational Drawing, dan Bonsai & Seni Rupa.
+Layanan & Program  : Penyelenggaraan pameran individu & kelompok, ruang kegiatan komunitas seni rupa, pameran dengan unsur edukatif (bonsai & drawing), serta pemanfaatan ruang oleh lingkungan akademik seni.
+Riwayat Pameran Terdokumentasi:
+- Pameran Lukisan Cat Air (5 Mei 2023): Pameran khusus teknik cat air sekaligus pembukaan galeri.
+- Aksarasa – Photography Exhibition (11–13 Mei 2023): Pameran karya visual medium fotografi.
+- Heavy Thought – Art Exhibition (14–16 Juli 2023): Pameran seni rupa oleh Seni Rupa Universitas PGRI Adi Buana Surabaya.
+- Bloko Suto (23–31 Agustus 2023): Pameran bersama pelaku seni Surabaya.
+- Glundung Semprong – Bonsai Art Exhibition (6–10 September 2023): Kolaborasi ~150 pohon bonsai dan 20 lukisan dari 13 seniman.
+Alamat & Kawasan   : Jl. Darmokali No. 14, Keputran, Kec. Tegalsari, Surabaya 60265.
+Jam & Tiket        : Setiap hari, 09.00–20.00 WIB. Harga tiket bervariasi per pameran.
+Kontak & Digital   : WhatsApp: +62 897-7225-758 | Instagram: @artlab.lounge
+Video Terkait      : https://www.youtube.com/watch?v=OMX0s8afh1o
+
+--------------------------------------------------------------------------------
+[GALERI 5] UYCC ART GALLERY (UNICORN YOUNG COLLECTORS CLUB ART GALLERY)
+--------------------------------------------------------------------------------
+Nama Resmi         : Unicorn Young Collectors Club Art Gallery
+Singkatan          : UYCC Art Gallery / UYCC
+Kategori           : Gallery – Galeri Seni Rupa Kontemporer
+Pendiri & Afiliasi : Aldridge Tjiptarahardja (pengembangan dari Unicorn Creative Space, Nov 2020)
+Tahun Pembukaan    : Maret 2023 (pameran pembuka bertajuk "Continuity")
+Status Koleksi     : Pameran temporer / bergilir
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/uycc-art-gallery/
+Deskripsi & Sejarah: Berawal dari Unicorn Creative Space (Nov 2020) dan resmi dibuka Maret 2023 di lantai 2 The Win Hotel Surabaya. Menjadi wadah bagi seniman lokal maupun internasional—khususnya emerging artists—untuk meningkatkan akses publik terhadap seni rupa kontemporer, mempertemukan seniman dengan kolektor muda, dan mendukung ekosistem seni Surabaya.
+Jenis Karya        : Seni Lukis (pop art, ekspresionisme, dll.), Seni Instalasi, Seni Interaktif, Video Mapping & Karya Visual, Patung & Objek 3D, Seni Kriya (keramik & karya seni Jepang), serta Art Toys (kolaborasi dengan Museum of Toys).
+Layanan & Fasilitas: Kunjungan & apresiasi pameran, penjualan karya seni, penyelenggaraan/fasilitasi pameran, kerja sama seniman & komunitas, penyewaan tempat & kunjungan rombongan, serta penyediaan e-katalog. Fasilitas: ruang pamer Lt. 2 The Win Hotel, area display, katalog digital, photo box (pameran tertentu), Temu Tamu Cafe (Lt. 1), dan parkir hotel.
+Riwayat Pameran Terdokumentasi:
+- Continuity (Maret–Mei 2023)
+- Picturesque (Juni–Agustus 2023)
+- From 0 to 100 (September–Desember 2023)
+- POPART: Gotta Collect 'Em All! (Agustus–September 2024)
+- The Superlative Artistry of Japan (Juni 2026)
+- Fragments of Being (Agustus 2026)
+- Meregang (September–Desember 2026)
+- We'll Figure It Out (Desember 2026–Mei 2027)
+Alamat & Akses     : Jl. Embong Tanjung No. 46–48, The Win Hotel Lt. 2, Kec. Genteng, Surabaya Pusat 60271 (±600 m / 9 menit jalan kaki dari Stasiun Surabaya Gubeng; akses kursi roda/lift perlu konfirmasi pengelola).
+Jam, Tiket & Aturan: Setiap hari, 12.00–20.00 WIB (dapat berubah sesuai jadwal pameran). Harga tiket bervariasi per pameran (pemesanan via Loket.com atau admin Linktree). Aturan umum: dilarang menyentuh karya, dilarang flash & tripod, dilarang membawa makanan/minuman.
+Kontak & Digital   : WhatsApp: 0822-2933-7092 | Telepon Bisnis: +62 813-3572-0132 | Instagram: @uycc.artgallery | Linktree: https://linktr.ee/uyccartgallery | Loket.com: https://www.loket.com/o/uyccartgallery
+Video Terkait      : https://www.youtube.com/watch?v=XNMmtOeLjN4
+
+--------------------------------------------------------------------------------
+[GALERI 6] ORASIS ART SPACE
+--------------------------------------------------------------------------------
+Nama Resmi         : Orasis Art Space
+Nama Sebelumnya    : Pelangi Nusantara Art Gallery (2002); Orasis Art Gallery (2005)
+Kategori           : Gallery – Ruang Seni Kontemporer Multidisipliner (Surabaya Barat)
+Pendiri & Tim Inti : Pendiri: Elizabeth (Liza) | Tim Inti: Deby P. Dewi (Managing Director), Danny Hartanto K. (Artistic Director), Zahwa E. Bella (Marcomm)
+Tagline            : “Memandang Lebih Dalam, Melihat Lebih Luas”
+URL Profil GLAMAPS : https://glamaps.page.gd/index.php/orasis-art-space/
+Deskripsi & Sejarah: Nama "Orasis" berasal dari bahasa Yunani Kuno yang berarti 'sebuah penglihatan'. Bermula tahun 2002 sebagai Pelangi Nusantara Art Gallery oleh Elizabeth (Liza), berubah menjadi Orasis Art Gallery pada 2005, kemudian membangun gedung baru di Surabaya Barat (dirancang arsitek Hermawan Dasmanto, ARA Studio) dan bertransformasi menjadi Orasis Art Space pada 2022 dengan pendekatan multidisipliner.
+Visi & Misi        :
+- Visi: Meningkatkan apresiasi kultural di masyarakat luas melalui pengembangan seni dan desain untuk kualitas hidup yang lebih baik.
+- Misi: (1) Menjadi wadah bertukar ide dan pengetahuan antara pelaku seni, desain, dan publik; (2) Menstimulasi kreativitas melalui program yang kontekstual, inspiratif, dan berkelanjutan; (3) Berkontribusi pada dialog lintas budaya untuk komunitas yang saling terhubung secara suportif.
+Fokus Seni (5 Ranah): Seni Visual, Arsitektur & Desain, Seni Pertunjukan, Musik, dan Literasi.
+Layanan & Fasilitas: Kunjungan pameran (wajib reservasi), Orasis Guided Tour (tur terpandu), Art Station & Lokakarya (Workshop), Family and Kids Guided Tour, Tur Bahasa Isyarat Indonesia (program tertentu), dan penyewaan ruang (Atria, Cafe, All Area). Fasilitas: ruang pamer utama, Atria Cafe & Retail, loker terbatas di pos tiket, mushola, area backyard, toilet, serta area parkir alternatif (6–10 mobil + parkir depan Bukit Golf B2).
+Riwayat Pameran Terdokumentasi:
+- Segue: Orasis Monographic Exhibition (21 Desember 2022–22 Januari 2023): Peringatan dua dekade perjalanan Orasis.
+- Aistheta dan Yang Kasatmata (3 Juni–13 Agustus 2023): Karya Goenawan Mohamad.
+- Biennale Jatim X: Invisible Territories (9 Desember 2023–6 Januari 2024): Penyelenggaraan Biennale Jawa Timur edisi ke-10.
+- A Man, A Monster & The Sea – Mulyana (23 November 2024–26 Januari 2025): Eksplorasi dunia bawah laut karya Mulyana.
+- Moelyono: Resisten (29 Oktober–25 November 2026): Pameran tunggal instalasi, lukisan, dan gambar Moelyono (kurator: Adi Wicaksono).
+Alamat & Akses     : Jl. Bukit Golf No. B2-25, Citraland, Kec. Sambikerep, Surabaya Barat 60219. Sebagian area mendukung pengunjung disabilitas; pengguna kursi roda & kereta bayi wajib konfirmasi sebelum reservasi.
+Jam, Tiket & Aturan: Setiap hari, 11.00–18.00 WIB (durasi 2–3 jam per sesi). Harga tiket mengikuti program & sesi. Ketentuan: Wajib reservasi H-1 daring; hanya diperbolehkan menggunakan kamera ponsel (tanpa flash, tripod, DSLR/mirrorless).
+Kontak & Digital   : WhatsApp: +62 813-3003-2006 | Email Program: program@orasis.art | Email Bisnis: business@orasis.art | Instagram: @orasisartspace | Website: https://orasis.art/ | Reservasi Online: https://orasis.art/reservasitiket/
+Video Terkait      : https://www.youtube.com/watch?v=--6ILiha1ZU
+================================================================================
