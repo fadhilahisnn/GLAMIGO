@@ -17,7 +17,8 @@ app.add_middleware(
 
 
 class ChatRequest(BaseModel):
-    pertanyaan: str
+    pertanyaan: str | None = None
+    message: str | None = None
 
 
 @app.get("/health")
@@ -27,4 +28,7 @@ def health():
 
 @app.post("/chat")
 def chat(req: ChatRequest):
-    return {"jawaban": answer(req.pertanyaan)}
+    teks = req.pertanyaan or req.message
+    if not teks:
+        return {"jawaban": "Maaf, pertanyaan kosong."}
+    return {"jawaban": answer(teks)}
