@@ -1,4 +1,5 @@
 import time
+import random
 import openai
 import chromadb
 from app.config import CHROMA_PATH, COLLECTION_NAME, CHAT_MODEL, EMBED_MODEL
@@ -29,6 +30,7 @@ def answer(question: str) -> str:
 Jawab HANYA berdasarkan konteks di bawah.
 Jika informasi tidak ada dalam konteks, katakan: "Maaf, informasi tersebut belum tersedia di knowledge base GLAMAPS."
 Gunakan bahasa Indonesia yang jelas dan ringkas.
+Jangan gunakan simbol markdown seperti **, *, #, atau backtick. Gunakan teks biasa dan tanda strip (-) untuk daftar.
 
 KONTEKS:
 {context}
@@ -37,7 +39,7 @@ PERTANYAAN:
 {question}
 """
 
-    max_retries = 3
+    max_retries = 4
     for attempt in range(max_retries):
         try:
             response = llm.chat.completions.create(
@@ -50,11 +52,16 @@ PERTANYAAN:
             )
             return response.choices[0].message.content
 
-        except (openai.InternalServerError, openai.APITimeoutError, openai.APIConnectionError) as e:
+        except (
+            openai.RateLimitError,
+            openai.InternalServerError,
+            openai.APITimeoutError,
+            openai.APIConnectionError,
+        ) as e:
             if attempt < max_retries - 1:
-                jeda = 2 ** attempt  # percobaan 1: tunggu 1 detik, percobaan 2: tunggu 2 detik
-                print(f"[WARN] Gagal ({type(e).__name__}), coba lagi dalam {jeda} detik...")
-                time.sleep(jeda)
+                wait_time = (2 ** attempt) + random.uniform(0, 1)
+                print(f"[WARN] {type(e).__name__}, tunggu {wait_time:.2f} detik...")
+                time.sleep(wait_time)
             else:
                 print(f"[ERROR] Gagal setelah {max_retries} percobaan: {e}")
                 return "Maaf, layanan AI sedang sibuk. Silakan coba lagi beberapa saat lagi."
